@@ -1,0 +1,28 @@
+{
+  "name": "cluys/ivy-dav",
+  "description": "Card- and CalDAV plugin for ivy CMS",
+  "type": "ivy-plugin",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Joep Dooper"
+    }
+  ],
+  "require": {
+    "php": ">=8.5.14"
+  },
+  "extra": {
+    "ivy": {
+      "name": "DAV",
+      "type": "integration",
+      "interface": "Cluys\\Plugin\\Dav\\DavPlugin"
+    }
+  },
+  "autoload": {
+    "psr-4": {
+      "Cluys\\Plugin\\Dav\\": "classes/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true
+}
